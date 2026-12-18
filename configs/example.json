@@ -1,0 +1,6 @@
+{
+  "task": "example",
+  "seeds": [0],
+  "epochs": 10,
+  "batch_size": 128
+}
